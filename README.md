@@ -17,6 +17,7 @@ This project documents an isolated virtual lab for practising log collection, en
 | Target Endpoint | Windows 11 (`CyberSam`) | `10.0.2.15` | Microsoft Sysmon (`SwiftOnSecurity` config), Winlogbeat 8.17 |
 | Attacker Machine | Kali Linux 2026.3 | `10.0.2.20` | Nmap |
 
+![Network Topology Diagram](topology.png)
 ---
 
 ## Simulations & Detections
